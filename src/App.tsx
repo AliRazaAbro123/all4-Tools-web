@@ -8,6 +8,11 @@ import { Footer } from './components/common/Footer';
 import { ToolLayout } from './components/common/ToolLayout';
 import { HomeView } from './components/home/HomeView';
 
+export const metadata = {
+  verification: {
+    google: "RxSrsQixBFzFP6nVpTnHClt2RhuhXag0eCHd49rRLxM",
+  },
+};
 
 // =====================================================
 // MAIN APP

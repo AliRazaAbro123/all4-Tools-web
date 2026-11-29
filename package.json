@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "sitemap": "node generate-sitemap.mjs",
-    "build": "node generate-sitemap.mjs && vite build",
+    "build": "node init && node generate-sitemap.mjs && vite build",
     "preview": "vite preview"
   },
   "engines": {
