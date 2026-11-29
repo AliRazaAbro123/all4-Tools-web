@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import path from "path";
 import { fileURLToPath } from "url";
 import tailwindcss from "@tailwindcss/vite";
@@ -19,7 +18,6 @@ export default defineConfig({
     },
   },
 });
-=======
 import path from "path";
 import { fileURLToPath } from "url";
 import tailwindcss from "@tailwindcss/vite";
@@ -40,4 +38,3 @@ export default defineConfig({
     },
   },
 });
->>>>>>> cd8a279f0fc171d1fb628d7fd46716168e6ce811
