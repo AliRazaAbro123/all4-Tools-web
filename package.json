@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "sitemap": "node scripts/generate-sitemap.mjs",
-    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "sitemap": "node generate-sitemap.mjs",
+    "build": "node generate-sitemap.mjs && vite build",
     "preview": "vite preview"
   },
   "engines": {
